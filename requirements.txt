@@ -1,0 +1,3 @@
+customtkinter
+pytz
+pygame   # safer than playsound
